@@ -1,22 +1,7 @@
-# Anwellup · 公开网站静态存档
+# ANWELLUP static publication
 
-[anwellup.com](https://anwellup.com/) 于 2026-12-14 的公开页面和同站资源。页面采集时间为北京时间 17:31:25 至 17:32:24。本分支独立保存静态文件，未配置自动发布。
+Static web content for GitHub Pages. Only the contents of the site folder are published.
 
-[site](site/) 保留网页原路径，共 280 个文件，覆盖站点地图中的全部 117 个页面、160 份公开资源，以及两份站点地图和 robots.txt。资源包括样式、脚本、字体、图片、视频、公开下载模板和页面导航数据。
+The catalogue includes the AWPW series, 12 models with 23 original product photos and drawings. The site retains the existing public documents, translations, enquiry flow, and previous download links.
 
-## 本地查看
-
-下载本分支并解压，在包含本说明的目录运行以下命令。第一行核对文件，第二行启动只监听本机的预览。
-
-~~~sh
-shasum -a 256 -c SHA256SUMS
-python3 -m http.server 8080 --bind 127.0.0.1 --directory site
-~~~
-
-浏览器打开 [本地首页](http://127.0.0.1:8080/)，按 Control+C 停止。站内使用根路径链接，请用本地服务器打开。网页保留线上外部链接和脚本，邮箱、WhatsApp 和统计功能可能连接真实服务。
-
-## 恢复范围
-
-可以从 HTML、CSS、JavaScript 和媒体文件恢复公开展示内容。存档不含原始构建项目、服务器端程序、数据库、用户数据或平台配置。动态服务和第三方资源需要另行接入。在测试环境验证页面、导航、多语言、图片和询价流程后再考虑发布。
-
-[SHA256SUMS](SHA256SUMS) 记录归档时各文件解压后的字节摘要。
+Verify the file list with `sha256sum -c SHA256SUMS` from this folder.
