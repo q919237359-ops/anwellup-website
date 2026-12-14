@@ -1,0 +1,10 @@
+/* Preserve the supplied 600 × 413 photographs and their visible factory detail. */
+.aw-factory-gallery-v24 .aw-mfg-view-media { aspect-ratio: 600 / 413; }
+.aw-factory-gallery-v24 .aw-mfg-view-media img { width: 100%; height: auto; object-fit: contain; }
+.aw-intl-factory-grid-v24 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.aw-intl-factory-grid-v24 img { display: block; width: 100%; height: auto; aspect-ratio: 600 / 413; object-fit: contain; }
+.aw-intl-factory-grid-v24 figcaption h3 { color: #29392c; margin: 0 0 .4rem; font-size: 1.1rem; line-height: 1.4; }
+.aw-intl-factory-grid-v24 figcaption p { margin: 0; font-size: .875rem; line-height: 1.65; }
+@media (max-width: 699px) {
+ .aw-intl-factory-grid-v24 { grid-template-columns: minmax(0, 1fr); }
+}

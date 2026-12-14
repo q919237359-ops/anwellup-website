@@ -1,0 +1,18 @@
+/* Same composition and motion; allow native-language line lengths to wrap. */
+.aw-localized-home .aw-hero-title { font-size: clamp(2.5rem, 3.6vw, 3.5rem); hyphens: manual; overflow-wrap: break-word; }
+.aw-localized-home .aw-language-badge { display: inline; font-size: .68em; font-weight: 700; letter-spacing: .05em; white-space: nowrap; opacity: .82; }
+.aw-localized-home .aw-hero-buttons .wp-block-button__link { white-space: normal; }
+.aw-localized-home .aw-custom-detail strong { min-width: 0; }
+.aw-localized-home .aw-production-v19-links a { flex-wrap: wrap; }
+.aw-localized-home .aw-production-v19-links .aw-language-badge { font-size: .68em; }
+
+@media(max-width: 699px) { .aw-localized-home .aw-hero-title { font-size: clamp(2rem, 8.5vw, 2.25rem); } }
+@media(max-width: 599px) {
+ .aw-localized-home .aw-home-hero .aw-hero-buttons { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); width: 100%; gap: 10px; }
+ .aw-localized-home .aw-home-hero .aw-hero-buttons .wp-block-button { display: flex; min-width: 0; }
+ .aw-localized-home .aw-home-hero .aw-hero-buttons .wp-block-button__link { display: flex; flex-wrap: wrap; align-content: center; justify-content: center; width: 100%; padding-inline: 10px; font-size: .8125rem; }
+ .aw-localized-home .aw-home-hero .aw-hero-note a { display: inline-block; padding-block: 8px; }
+}
+.aw-localized-home .aw-language-badge { margin-inline-start: .25em; }
+.aw-localized-home .aw-home-main :is(p,h2,h3,a,strong) { overflow-wrap: anywhere; hyphens: auto; }
+.aw-localized-home .aw-facts-grid > *, .aw-localized-home .aw-route-row > *, .aw-localized-home .aw-custom-detail p > * { min-width: 0; }

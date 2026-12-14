@@ -1,0 +1,145 @@
+/* v22 single-row navigation. Existing public asset path and footer are retained. */
+.aw-navigation-v21 .aw-header-actions { gap: clamp(12px, 1.3vw, 20px); min-width: 0; }
+.aw-navigation-v21 .aw-header-enquire { flex-shrink: 0; }
+.aw-navigation-v21 .aw-header-enquire .wp-block-button__link { white-space: nowrap; }
+.aw-navigation-v21 .aw-main-navigation { min-width: 0; font-size: .8125rem; }
+.aw-navigation-v21 .wp-block-navigation-item { min-width: 0; }
+.aw-navigation-v21 .wp-block-navigation-item__content { min-height: 44px; display: flex; align-items: center; gap: 6px; font: inherit; line-height: 1.4; text-decoration: none; }
+.aw-navigation-v21 .wp-block-navigation-submenu__toggle { cursor: pointer; }
+.aw-navigation-v21 .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container { min-width: 200px; max-width: min(280px, calc(100vw - 40px)); padding: 8px; color: #29392c; background: #fbfaf7; border: 1px solid #d6ded0; border-radius: 4px; box-shadow: 0 12px 28px rgb(25 40 28 / 12%); }
+.aw-navigation-v21 .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container .wp-block-navigation-item { width: 100%; }
+.aw-navigation-v21 .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container a { width: 100%; padding: 8px 12px; white-space: normal; overflow-wrap: anywhere; }
+.aw-navigation-v21 .aw-language-menu .wp-block-navigation__submenu-container { right: 0; left: auto; }
+.aw-navigation-v21 a:focus-visible, .aw-navigation-v21 button:focus-visible, .aw-footer-v19 a:focus-visible { outline: 3px solid #9a4a0b; outline-offset: 3px; border-radius: 2px; text-decoration: none; }
+.aw-navigation-v21 .wp-block-navigation__submenu-container a:focus-visible { outline-offset: -3px; }
+/* One menu owns every business destination. Opening it exposes all nine links. */
+.aw-navigation-v21 .aw-main-navigation .wp-block-navigation__responsive-container.is-menu-open { max-height: 100dvh; overflow-y: auto; overscroll-behavior: contain; padding: 16px 20px max(24px, env(safe-area-inset-bottom)); color: #29392c; background: #fbfaf7; }
+.aw-navigation-v21 .aw-main-navigation .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content { width: 100%; padding-top: 56px; padding-bottom: 12px; align-items: stretch; }
+.aw-navigation-v21 .aw-main-navigation .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content > .wp-block-navigation__container { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; align-items: stretch; gap: 0 20px; }
+.aw-navigation-v21 .aw-main-navigation .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation-item { width: 100%; align-items: stretch; border-bottom: 1px solid #d6ded0; }
+.aw-navigation-v21 .aw-main-navigation .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation-item__content { width: 100%; min-height: 60px; justify-content: flex-start; font-size: .9375rem; line-height: 1.45; text-align: left; white-space: normal; overflow-wrap: anywhere; }
+.aw-navigation-v21 .aw-main-navigation .wp-block-navigation__responsive-container.is-menu-open .aw-language-menu { grid-column: 1 / -1; border-bottom: 0; padding-top: 12px; }
+.aw-navigation-v21 .aw-main-navigation .wp-block-navigation__responsive-container.is-menu-open .aw-language-menu > button { min-height: 44px; font-size: .8125rem; font-weight: 600; }
+.aw-navigation-v21 .aw-main-navigation .wp-block-navigation__responsive-container.is-menu-open .aw-language-menu > .wp-block-navigation__submenu-container { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); box-sizing: border-box; width: 100%; min-width: 0; max-width: none; padding: 0; align-items: stretch; gap: 0 20px; }
+.aw-navigation-v21 .aw-main-navigation .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__submenu-container .wp-block-navigation-item__content { min-height: 44px; font-size: .875rem; }
+.aw-navigation-v21 .is-menu-open .wp-block-navigation__responsive-container-close { min-width: 44px; min-height: 44px; padding: 10px; }
+/* All nine destinations remain directly clickable on one desktop line. */
+.aw-header-part { position: sticky; top: 0; z-index: 1000; }
+.aw-site-header.aw-navigation-v21 { padding-inline: clamp(20px, 3vw, 48px); color: #29392c; background: #fbfaf7; transition: background-color 200ms ease, border-color 200ms ease, box-shadow 200ms ease; }
+.aw-navigation-v21 .aw-header-inner { width: 100%; max-width: 1680px; min-height: 80px; gap: clamp(18px, 1.8vw, 30px); }
+.aw-navigation-v21 .aw-wordmark, .aw-navigation-v21 .aw-wordmark img { width: clamp(150px, 12vw, 176px); }
+.aw-navigation-v21 .aw-wordmark a { position: relative; }
+.aw-navigation-v21 .aw-wordmark img { opacity: 0; transform: none; transition: opacity 200ms ease; }
+.aw-navigation-v21 .aw-wordmark a::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: #29392c; -webkit-mask: url('../brand/wordmark-orange-cropped.png') left center / contain no-repeat; mask: url('../brand/wordmark-orange-cropped.png') left center / contain no-repeat; opacity: 1; transform: none; transition: opacity 200ms ease; }
+.aw-navigation-v21 .aw-header-enquire .wp-block-button__link { min-height: 44px; padding: 11px 18px; font-size: 14px; }
+.aw-navigation-v21 .aw-main-navigation { color: #29392c; font-size: 14px; }
+.aw-navigation-v21 .aw-nav-direct > a { position: relative; text-decoration: none; transition: color 160ms ease; }
+.aw-navigation-v21 .aw-nav-direct > a::after { content: ''; position: absolute; left: 0; right: 0; bottom: 5px; height: 2px; background: #ff7614; transform: scaleX(0); transform-origin: left center; transition: transform 180ms cubic-bezier(.23,1,.32,1); }
+.aw-navigation-v21 .aw-nav-direct.current-menu-item > a::after { transform: scaleX(1); }
+/* The four homepages fade into the hero at the top; scrolling keeps the paper header.
+   Keep the glass behind an explicit foreground layer. Neither header ancestor gets
+   a transform/filter, so the fixed mobile menu remains anchored to the viewport. */
+.home .aw-site-header.aw-navigation-v21 { position: relative; }
+.home .aw-site-header.aw-navigation-v21 > .aw-header-inner { position: relative; z-index: 1; }
+.home .aw-site-header.aw-navigation-v21 .aw-main-navigation,
+.home .aw-site-header.aw-navigation-v21 .aw-main-navigation :is(a, button) { color: #29392c; }
+.home .aw-site-header.aw-navigation-v21::before {
+  content: ''; position: absolute; z-index: 0; inset: 0 0 -28px; pointer-events: none;
+  background: linear-gradient(180deg, rgb(251 250 247 / 94%) 0%, rgb(251 250 247 / 80%) 45%, rgb(251 250 247 / 52%) 76%, rgb(251 250 247 / 8%) 100%);
+  -webkit-backdrop-filter: blur(14px) saturate(1.08); backdrop-filter: blur(14px) saturate(1.08);
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 72%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 0%, #000 72%, transparent 100%);
+  opacity: 0; transition: opacity 220ms ease;
+}
+html.aw-header-immersive:not(.aw-nav-scrolled) .home .aw-site-header.aw-navigation-v21 { background: transparent; border-bottom-color: transparent; box-shadow: none; }
+html.aw-header-immersive:not(.aw-nav-scrolled) .home .aw-site-header.aw-navigation-v21::before { opacity: 1; }
+/* Avoid stacking the old opaque hero wash under the new glass layer. Only its header strip is affected. */
+html.aw-header-immersive:not(.aw-nav-scrolled) .home .aw-home-hero::before { background: none; }
+@media (prefers-reduced-transparency: reduce) {
+  html.aw-header-immersive:not(.aw-nav-scrolled) .home .aw-site-header.aw-navigation-v21 { background: #fbfaf7; border-bottom-color: #e3e6df; }
+  .home .aw-site-header.aw-navigation-v21::before { -webkit-backdrop-filter: none; backdrop-filter: none; opacity: 0 !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home .aw-site-header.aw-navigation-v21::before { transition: none; }
+}
+html.aw-nav-scrolled .aw-site-header.aw-navigation-v21 { background: #fbfaf7; color: #29392c; border-bottom-color: #e3e6df; box-shadow: 0 3px 18px rgb(18 34 22 / 6%); }
+html.aw-nav-scrolled .aw-navigation-v21 .aw-main-navigation,
+html.aw-nav-scrolled .aw-navigation-v21 .wp-block-navigation__responsive-container:not(.is-menu-open) > .wp-block-navigation__responsive-dialog > .wp-block-navigation__responsive-container-content > .wp-block-navigation__container > .wp-block-navigation-item > .wp-block-navigation-item__content,
+html.aw-nav-scrolled .aw-navigation-v21 .wp-block-navigation__responsive-container-open { color: #29392c; }
+html.aw-nav-scrolled .aw-navigation-v21 .aw-wordmark img { opacity: 1; transform: none; }
+html.aw-nav-scrolled .aw-navigation-v21 .aw-wordmark a::after { opacity: 0; transform: none; }
+html.aw-nav-scrolled .aw-navigation-v21 .aw-header-enquire .wp-block-button__link { color: #fbfaf7; background: #29392c; border-color: #29392c; }
+html.aw-nav-scrolled .aw-navigation-v21 :is(a, button):focus-visible { outline-color: #9a4a0b; }
+html.aw-nav-scrolled .aw-navigation-v21 .wp-block-navigation__submenu-container,
+html.aw-nav-scrolled .aw-navigation-v21 .wp-block-navigation__submenu-container a { color: #29392c; }
+html.aw-nav-scrolled .aw-navigation-v21 .is-menu-open :is(a, button):focus-visible,
+html.aw-nav-scrolled .aw-navigation-v21 .wp-block-navigation__submenu-container a:focus-visible { outline-color: #9a4a0b; }
+body.home { --aw-header-fallback: 81px; }
+/* Mobile is the default; the desktop query replaces it in one place.
+   This leaves no unstyled gap at fractional viewport widths during browser zoom. */
+.aw-navigation-v21 .wp-block-navigation__responsive-container:not(.is-menu-open) { display: none; }
+.aw-navigation-v21 .wp-block-navigation__responsive-container-open { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 10px; min-width: 44px; min-height: 44px; --aw-menu-label: "Menu"; }
+.aw-navigation-v21 .wp-block-navigation__responsive-container-open svg { display: block; width: 24px; height: 24px; flex: 0 0 24px; }
+html:lang(de) .aw-navigation-v21 .wp-block-navigation__responsive-container-open { --aw-menu-label: "Menü"; }
+html:lang(es) .aw-navigation-v21 .wp-block-navigation__responsive-container-open { --aw-menu-label: "Menú"; }
+/* A visible label identifies the collapsed tablet menu. The existing aria-label
+   remains its accessible name; the empty alternative makes this text decorative. */
+@media (min-width: 600px) {
+  .aw-navigation-v21 .wp-block-navigation__responsive-container-open::after { content: var(--aw-menu-label); content: var(--aw-menu-label) / ""; font-size: 14px; font-weight: 600; line-height: 1; white-space: nowrap; }
+}
+@media (min-width: 1280px) {
+  .aw-navigation-v21 .aw-header-actions { flex: 1; justify-content: flex-end; gap: clamp(16px, 1.5vw, 24px); }
+  .aw-navigation-v21 .aw-main-navigation { flex: 1 1 auto; }
+  .aw-navigation-v21 .wp-block-navigation__responsive-container:not(.is-menu-open) { width: 100%; display: block; }
+  .aw-navigation-v21 .wp-block-navigation__responsive-container-open { display: none; }
+  .aw-navigation-v21 .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__responsive-container-content > .wp-block-navigation__container { display: flex; flex-flow: row nowrap; width: 100%; justify-content: flex-end; align-items: center; gap: clamp(12px, 1.1vw, 19px); }
+  .aw-navigation-v21 .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__container > .wp-block-navigation-item { flex: 0 0 auto; font-size: 15px; font-weight: 500; }
+  .aw-navigation-v21 .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__container > .wp-block-navigation-item > .wp-block-navigation-item__content { white-space: nowrap; }
+}
+@media (min-width: 1280px) and (max-width: 1439px) {
+  .aw-navigation-v21 .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__container > .wp-block-navigation-item { font-size: 14px; }
+  .aw-navigation-v21 .aw-header-inner { gap: 18px; }
+  .aw-navigation-v21 .aw-wordmark, .aw-navigation-v21 .aw-wordmark img { width: 150px; }
+}
+@media (max-width: 1279px) {
+  .aw-navigation-v21 .aw-header-inner { min-height: 76px; }
+  body.home { --aw-header-fallback: 77px; }
+}
+@media (max-width: 699px) {
+  .aw-navigation-v21 .aw-header-inner { gap: 10px; }
+  .aw-navigation-v21 .aw-wordmark, .aw-navigation-v21 .aw-wordmark img { width: 140px; }
+}
+@media (max-width: 699px) {
+  .aw-navigation-v21 .aw-header-actions { gap: 8px; }
+}
+@media (max-width: 359px) {
+  .aw-navigation-v21 .aw-header-actions { gap: 4px; }
+  .aw-navigation-v21 .aw-header-enquire .wp-block-button__link { padding-inline: 6px; }
+  .aw-navigation-v21 .aw-main-navigation .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation-item__content { font-size: .875rem; }
+}
+@media (hover: hover) and (pointer: fine) {
+  .aw-navigation-v21 .aw-nav-direct > a:hover::after { transform: scaleX(1); }
+  .aw-navigation-v21 .aw-nav-direct > a:hover { text-decoration: none; }
+  html.aw-nav-scrolled .aw-navigation-v21 .aw-header-enquire .wp-block-button__link:hover { background: #415341; color: #fbfaf7; }
+  .aw-navigation-v21 .wp-block-navigation__submenu-container a:hover { background: #e8ede4; text-decoration: none; }
+  .aw-footer-v19 .aw-footer-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .aw-site-header.aw-navigation-v21, .aw-navigation-v21 .wp-block-navigation__submenu-container, .aw-navigation-v21 :is(a, button), .aw-navigation-v21 .aw-wordmark img, .aw-navigation-v21 .aw-wordmark a::after, .aw-navigation-v21 .aw-nav-direct > a::after { animation: none; transition: none; }
+}
+/* Existing v19 footer rules are retained. */
+.aw-footer-v19 .aw-footer-columns { display: grid; grid-template-columns: minmax(210px, 1.35fr) repeat(4, minmax(0, 1fr)); gap: 32px; }
+.aw-footer-v19 .aw-footer-columns > .wp-block-column { min-width: 0; }
+.aw-footer-v19 .aw-footer-columns h2 { font-size: .875rem; line-height: 1.5; letter-spacing: 0; }
+.aw-footer-v19 .aw-footer-intro { max-width: 280px; }
+.aw-footer-v19 .aw-footer-links { list-style: none; margin: 0; padding: 0; }
+.aw-footer-v19 .aw-footer-links li { margin: 0; }
+.aw-footer-v19 .aw-footer-links a { display: inline-flex; align-items: center; min-height: 44px; padding-block: 7px; font-size: .875rem; line-height: 1.5; text-decoration: none; overflow-wrap: anywhere; }
+@media (max-width: 1099px) {
+  .aw-footer-v19 .aw-footer-columns { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+  .aw-footer-v19 .aw-footer-brand-column { grid-column: 1 / -1; }
+  .aw-footer-v19 .aw-footer-intro { max-width: 480px; }
+}
+@media (max-width: 699px) {
+  .aw-footer-v19 .aw-footer-columns { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 20px; }
+}
