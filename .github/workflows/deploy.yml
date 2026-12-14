@@ -53,13 +53,28 @@ jobs:
       - name: Validate exported site before publishing
         run: pnpm test:release --production
 
+      - name: Check out the approved static storefront
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0
+        with:
+          ref: 200f273d726586fc44de92b63baac16534f7024a
+          path: published
+          persist-credentials: false
+
+      - name: Verify the static release before publishing
+        working-directory: published
+        run: |
+          sha256sum --check --quiet SHA256SUMS
+          test "$(cat site/CNAME)" = "anwellup.com"
+          test -f site/products/takeaway-boxes-containers/high-class-smooth-wall-containers/index.html
+          test -f site/rfq/index.html
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
 
       - name: Upload production artifact
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
         with:
-          path: ./out
+          path: ./published/site
 
   deploy:
     environment:
@@ -84,5 +99,15 @@ jobs:
         with:
           node-version: 22
 
+      - name: Check the public catalogue before notifying search engines
+        id: catalogue
+        run: |
+          if curl --fail --silent --show-error --max-time 20 'https://anwellup.com/products/takeaway-boxes-containers/high-class-smooth-wall-containers/' -o "$RUNNER_TEMP/collection.html" && grep -q 'AWPW-225' "$RUNNER_TEMP/collection.html"; then
+            echo "live=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::The custom domain has not served the new catalogue yet. IndexNow skipped."
+          fi
+
       - name: Notify IndexNow of published URLs
+        if: steps.catalogue.outputs.live == 'true'
         run: node scripts/submit-indexnow.mjs
